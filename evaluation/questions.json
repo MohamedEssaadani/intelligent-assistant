@@ -1,0 +1,22 @@
+[
+  {"question": "How long do I have to ask for a refund?", "reference": "You have 30 days from purchase."},
+  {"question": "What condition must a returned item be in?", "reference": "It must be unused and in its original packaging."},
+  {"question": "How is a refund paid?", "reference": "To the original payment method, within 5 business days after the item is received."},
+  {"question": "If I order at 10 am on a business day, when does it leave the warehouse?", "reference": "The same business day."},
+  {"question": "How long does domestic delivery take?", "reference": "2 to 3 business days."},
+  {"question": "How long does delivery abroad take?", "reference": "7 to 10 business days."},
+  {"question": "Do you deliver on Sundays?", "reference": "No, there are no deliveries on Sundays."},
+  {"question": "How long is the warranty on electronics?", "reference": "24 months from the delivery date."},
+  {"question": "Is water damage covered by the warranty?", "reference": "No, water damage is not covered."},
+  {"question": "What do I need to make a warranty claim?", "reference": "The original invoice."},
+  {"question": "When is customer support available?", "reference": "Monday to Friday from 9 am to 6 pm."},
+  {"question": "How fast are emails answered?", "reference": "Within one business day."},
+  {"question": "Who can use phone support?", "reference": "Customers with orders above 100 euros."},
+  {"question": "What is the minimum password length?", "reference": "12 characters."},
+  {"question": "What happens after several wrong passwords?", "reference": "The account is locked for 15 minutes after 5 failed attempts."},
+  {"question": "How long is a password reset link valid?", "reference": "1 hour."},
+  {"question": "How many points do I earn per euro?", "reference": "1 point for each euro spent."},
+  {"question": "What can I get with 100 points?", "reference": "A voucher of 5 euros."},
+  {"question": "Do loyalty points expire?", "reference": "Yes, 12 months after they are earned."},
+  {"question": "My phone fell and broke. Is that covered?", "reference": "No, accidental drops are not covered by the warranty."}
+]

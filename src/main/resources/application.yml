@@ -1,0 +1,54 @@
+spring:
+  application:
+    name: intelligent-backend-assistant
+  datasource:
+    url: ${DB_URL:jdbc:postgresql://localhost:5432/assistant}
+    username: ${DB_USERNAME:assistant}
+    password: ${DB_PASSWORD:assistant}
+  ai:
+    model:
+      # Chat provider: ollama (local, default) or anthropic (paid API). Embeddings stay on Ollama.
+      chat: ${CHAT_PROVIDER:ollama}
+    anthropic:
+      api-key: ${ANTHROPIC_API_KEY:}
+      chat:
+        model: ${ANTHROPIC_CHAT_MODEL:claude-haiku-5-5}
+        max-tokens: ${ANTHROPIC_MAX_TOKENS:1024}
+    ollama:
+      base-url: ${OLLAMA_BASE_URL:http://localhost:11434}
+      chat:
+        options:
+          model: ${OLLAMA_CHAT_MODEL:llama3.2}
+          temperature: 0.2
+      embedding:
+        model: ${OLLAMA_EMBEDDING_MODEL:nomic-embed-text}
+      init:
+        pull-model-strategy: never
+    vectorstore:
+      pgvector:
+        initialize-schema: true
+        index-type: HNSW
+        distance-type: COSINE_DISTANCE
+        dimensions: ${EMBEDDING_DIMENSIONS:768}
+
+assistant:
+  llm:
+    # USD per million tokens. Check current prices before relying on the estimate.
+    # claude-haiku-5-5 rates apply to prompts up to 100,000 tokens.
+    pricing:
+      "[claude-haiku-5-5]":
+        input-per-million: 0.10
+        output-per-million: 0.50
+      "[llama3.2]":
+        input-per-million: 0
+        output-per-million: 0
+  rag:
+    chunk-size-tokens: ${RAG_CHUNK_SIZE_TOKENS:500}
+    # Minimum cosine similarity (0..1). Tune per embedding model.
+    similarity-threshold: ${RAG_SIMILARITY_THRESHOLD:0.5}
+    default-top-k: ${RAG_DEFAULT_TOP_K:4}
+    max-top-k: ${RAG_MAX_TOP_K:20}
+
+logging:
+  level:
+    com.example.assistant: INFO

@@ -1,0 +1,8 @@
+[
+  {"externalId": "eval-refunds", "title": "Refund Policy", "content": "Customers can request a refund within 30 days of purchase. The item must be unused and in its original packaging. Refunds are paid to the original payment method within 5 business days after the returned item is received."},
+  {"externalId": "eval-shipping", "title": "Shipping Times", "content": "Orders placed before 2 pm leave the warehouse the same business day. Domestic delivery takes 2 to 3 business days. International delivery takes 7 to 10 business days. There are no deliveries on Sundays."},
+  {"externalId": "eval-warranty", "title": "Warranty", "content": "All electronic products have a warranty of 24 months from the delivery date. The warranty covers manufacturing defects. It does not cover water damage or accidental drops. A claim requires the original invoice."},
+  {"externalId": "eval-support", "title": "Customer Support", "content": "Support is available Monday to Friday from 9 am to 6 pm. Email requests are answered within one business day. Phone support is reserved for orders above 100 euros."},
+  {"externalId": "eval-account", "title": "Account Security", "content": "A password must contain at least 12 characters. An account is locked for 15 minutes after 5 failed sign-in attempts. A password reset link expires after 1 hour."},
+  {"externalId": "eval-loyalty", "title": "Loyalty Program", "content": "Members earn 1 point for each euro spent. 100 points give a voucher of 5 euros. Points expire 12 months after they are earned."}
+]

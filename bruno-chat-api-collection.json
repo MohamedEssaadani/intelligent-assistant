@@ -1,0 +1,85 @@
+{
+  "info": {
+    "_postman_id": "5c3a5c08-8d2f-4b41-9df4-7d6d8cb8ec01",
+    "name": "Intelligent Backend Assistant API",
+    "description": "Postman-compatible collection for importing into Bruno and testing the Spring AI chat endpoint.",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+  },
+  "variable": [
+    {
+      "key": "baseUrl",
+      "value": "http://localhost:8080",
+      "type": "string"
+    }
+  ],
+  "item": [
+    {
+      "name": "Chat Assistant",
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json",
+            "type": "text"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"message\": \"Explain dependency injection in Spring\"\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "{{baseUrl}}/api/chat",
+          "host": [
+            "{{baseUrl}}"
+          ],
+          "path": [
+            "api",
+            "chat"
+          ]
+        },
+        "description": "Sends a user message to the local Spring AI assistant.\n\nEquivalent cURL:\n\ncurl -X POST http://localhost:8080/api/chat -H \"Content-Type: application/json\" -d \"{\\\"message\\\":\\\"Explain dependency injection in Spring\\\"}\""
+      },
+      "response": []
+    },
+    {
+      "name": "Validation - Blank Message",
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json",
+            "type": "text"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"message\": \" \"\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "{{baseUrl}}/api/chat",
+          "host": [
+            "{{baseUrl}}"
+          ],
+          "path": [
+            "api",
+            "chat"
+          ]
+        },
+        "description": "Verifies that blank messages are rejected with HTTP 400."
+      },
+      "response": []
+    }
+  ]
+}
